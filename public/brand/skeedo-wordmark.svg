@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1695 378" width="1695" height="378" role="img" aria-label="SKEEDO">
+  <defs>
+    <style>
+      @font-face {
+        font-family: 'Big Shoulders Display Local';
+        font-style: normal;
+        font-weight: 100 900;
+        src: url(/fonts/skeedo-big-shoulders-display.ttf) format('truetype');
+      }
+      text { font-family: 'Big Shoulders Display Local', 'Arial Narrow', sans-serif; }
+    </style>
+  </defs>
+  <text x="847.5" y="300" text-anchor="middle" font-size="300" font-weight="800" letter-spacing="6" fill="#F2C94C">SKEEDO</text>
+</svg>
